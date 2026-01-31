@@ -17,7 +17,7 @@
     "@faker-js/faker": "^10.1.0",
     "ai": "^5.0.86",
     "csv-stringify": "^6.6.0",
-    "fast-xml-parser": "^5.3.0",
+    "fast-xml-parser": "^5.3.4",
     "gpt-tokenizer": "^3.2.0",
     "ofetch": "^1.5.1",
     "p-map": "^7.0.3",
